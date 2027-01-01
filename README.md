@@ -48,4 +48,4 @@ Bricolage Grotesque, Inter and JetBrains Mono are in `editable/assets/fonts/`. T
 - If you mention the free plan, use: "1,000 free enrichments plus 100 free search records, no card."
 - If you describe plans as unlimited, mention fair-use limits.
 - Do not share real personal data in screenshots.
-- Questions: press@leadsets.ai.
+- Questions: affiliates@leadsets.ai for affiliates, creators@leadsets.ai for creators.
