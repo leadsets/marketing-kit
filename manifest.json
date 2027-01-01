@@ -1,0 +1,2014 @@
+{
+ "name": "Leadsets marketing kit",
+ "updated": "2027-01-01",
+ "files": [
+  {
+   "file": "README.md",
+   "category": "docs",
+   "format": "md",
+   "bytes": 3829
+  },
+  {
+   "file": "banners/linkedin-event-banner_1128x191.png",
+   "category": "banners",
+   "format": "png",
+   "width": 1128,
+   "height": 191,
+   "bytes": 33246
+  },
+  {
+   "file": "banners/linkedin-profile-banner_dark_1584x396.png",
+   "category": "banners",
+   "format": "png",
+   "width": 1584,
+   "height": 396,
+   "bytes": 65695
+  },
+  {
+   "file": "banners/linkedin-profile-banner_light_1584x396.png",
+   "category": "banners",
+   "format": "png",
+   "width": 1584,
+   "height": 396,
+   "bytes": 64085
+  },
+  {
+   "file": "banners/newsletter-header_dark_1200x400.png",
+   "category": "banners",
+   "format": "png",
+   "width": 1200,
+   "height": 400,
+   "bytes": 58689
+  },
+  {
+   "file": "banners/newsletter-header_light_1200x400.png",
+   "category": "banners",
+   "format": "png",
+   "width": 1200,
+   "height": 400,
+   "bytes": 57324
+  },
+  {
+   "file": "banners/x-header_dark_1500x500.png",
+   "category": "banners",
+   "format": "png",
+   "width": 1500,
+   "height": 500,
+   "bytes": 60243
+  },
+  {
+   "file": "banners/x-header_light_1500x500.png",
+   "category": "banners",
+   "format": "png",
+   "width": 1500,
+   "height": 500,
+   "bytes": 60033
+  },
+  {
+   "file": "banners/youtube-thumbnail_1280x720.png",
+   "category": "banners",
+   "format": "png",
+   "width": 1280,
+   "height": 720,
+   "bytes": 106990
+  },
+  {
+   "file": "brand/colors.json",
+   "category": "brand",
+   "format": "json",
+   "bytes": 1531
+  },
+  {
+   "file": "brand/leadsets-brand-sheet.pdf",
+   "category": "brand",
+   "format": "pdf",
+   "bytes": 54874
+  },
+  {
+   "file": "brand/leadsets-brand-sheet.png",
+   "category": "brand",
+   "format": "png",
+   "width": 1588,
+   "height": 2246,
+   "bytes": 329079
+  },
+  {
+   "file": "carousel/leadsets-carousel.pdf",
+   "category": "carousel",
+   "format": "pdf",
+   "bytes": 185516
+  },
+  {
+   "file": "carousel/slide-1.png",
+   "category": "carousel",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 145352
+  },
+  {
+   "file": "carousel/slide-2.png",
+   "category": "carousel",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 121546
+  },
+  {
+   "file": "carousel/slide-3.png",
+   "category": "carousel",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 144718
+  },
+  {
+   "file": "carousel/slide-4.png",
+   "category": "carousel",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 122776
+  },
+  {
+   "file": "carousel/slide-5.png",
+   "category": "carousel",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 145435
+  },
+  {
+   "file": "carousel/slide-6.png",
+   "category": "carousel",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 94729
+  },
+  {
+   "file": "copy/agencies.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 458
+  },
+  {
+   "file": "copy/agent-builders.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 499
+  },
+  {
+   "file": "copy/automation-builders.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 433
+  },
+  {
+   "file": "copy/consultants.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 426
+  },
+  {
+   "file": "copy/creators.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 412
+  },
+  {
+   "file": "copy/developers.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 435
+  },
+  {
+   "file": "copy/disclosures.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 578
+  },
+  {
+   "file": "copy/emails.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 746
+  },
+  {
+   "file": "copy/founders.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 431
+  },
+  {
+   "file": "copy/newsletters.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 559
+  },
+  {
+   "file": "copy/program-notes.md",
+   "category": "copy",
+   "format": "md",
+   "bytes": 779
+  },
+  {
+   "file": "copy/recruiters.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 430
+  },
+  {
+   "file": "copy/sales-trainers.txt",
+   "category": "copy",
+   "format": "txt",
+   "bytes": 433
+  },
+  {
+   "file": "copy/swipe-copy.md",
+   "category": "copy",
+   "format": "md",
+   "bytes": 6879
+  },
+  {
+   "file": "demo/connect-mcp_1600x1000.png",
+   "category": "demo",
+   "format": "png",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 122377
+  },
+  {
+   "file": "demo/enrich-person_1600x1000.png",
+   "category": "demo",
+   "format": "png",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 117874
+  },
+  {
+   "file": "demo/leadsets-demo-poster_1200x675.png",
+   "category": "demo",
+   "format": "png",
+   "width": 1200,
+   "height": 675,
+   "bytes": 92824
+  },
+  {
+   "file": "demo/leadsets-demo_1200x675.gif",
+   "category": "demo",
+   "format": "gif",
+   "width": 1200,
+   "height": 675,
+   "bytes": 108660
+  },
+  {
+   "file": "demo/leadsets-demo_1200x676.mp4",
+   "category": "demo",
+   "format": "mp4",
+   "width": 1200,
+   "height": 676,
+   "bytes": 92259
+  },
+  {
+   "file": "demo/n8n-workflow_1600x1000.png",
+   "category": "demo",
+   "format": "png",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 122914
+  },
+  {
+   "file": "demo/search-people_1600x1000.png",
+   "category": "demo",
+   "format": "png",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 145063
+  },
+  {
+   "file": "editable/assets/edit.js",
+   "category": "editable",
+   "format": "js",
+   "bytes": 367
+  },
+  {
+   "file": "editable/assets/fonts/BricolageGrotesque_700Bold.ttf",
+   "category": "editable",
+   "format": "ttf",
+   "bytes": 90952
+  },
+  {
+   "file": "editable/assets/fonts/BricolageGrotesque_800ExtraBold.ttf",
+   "category": "editable",
+   "format": "ttf",
+   "bytes": 91056
+  },
+  {
+   "file": "editable/assets/fonts/Inter_400Regular.ttf",
+   "category": "editable",
+   "format": "ttf",
+   "bytes": 342408
+  },
+  {
+   "file": "editable/assets/fonts/Inter_500Medium.ttf",
+   "category": "editable",
+   "format": "ttf",
+   "bytes": 342892
+  },
+  {
+   "file": "editable/assets/fonts/Inter_600SemiBold.ttf",
+   "category": "editable",
+   "format": "ttf",
+   "bytes": 343632
+  },
+  {
+   "file": "editable/assets/fonts/JetBrainsMono_400Regular.ttf",
+   "category": "editable",
+   "format": "ttf",
+   "bytes": 114904
+  },
+  {
+   "file": "editable/assets/fonts/JetBrainsMono_500Medium.ttf",
+   "category": "editable",
+   "format": "ttf",
+   "bytes": 114920
+  },
+  {
+   "file": "editable/assets/fonts/OFL-bricolage.txt",
+   "category": "editable",
+   "format": "txt",
+   "bytes": 4403
+  },
+  {
+   "file": "editable/assets/fonts/OFL-inter.txt",
+   "category": "editable",
+   "format": "txt",
+   "bytes": 4377
+  },
+  {
+   "file": "editable/assets/fonts/OFL-jetbrains.txt",
+   "category": "editable",
+   "format": "txt",
+   "bytes": 4399
+  },
+  {
+   "file": "editable/assets/kit.css",
+   "category": "editable",
+   "format": "css",
+   "bytes": 4363
+  },
+  {
+   "file": "editable/assets/logos/app-icon-cream.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 512,
+   "height": 512,
+   "bytes": 751
+  },
+  {
+   "file": "editable/assets/logos/app-icon-ink.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 512,
+   "height": 512,
+   "bytes": 751
+  },
+  {
+   "file": "editable/assets/logos/leadsets-logo-reversed.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 240,
+   "height": 48,
+   "bytes": 10556
+  },
+  {
+   "file": "editable/assets/logos/leadsets-logo.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 240,
+   "height": 48,
+   "bytes": 10556
+  },
+  {
+   "file": "editable/assets/logos/leadsets-mark-reversed.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 56,
+   "height": 56,
+   "bytes": 670
+  },
+  {
+   "file": "editable/assets/logos/leadsets-mark-small.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 56,
+   "height": 56,
+   "bytes": 628
+  },
+  {
+   "file": "editable/assets/logos/leadsets-mark.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 56,
+   "height": 56,
+   "bytes": 670
+  },
+  {
+   "file": "editable/html/banners/linkedin-event-banner_1128x191.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1128,
+   "height": 191,
+   "bytes": 4875
+  },
+  {
+   "file": "editable/html/banners/linkedin-profile-banner_dark_1584x396.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1584,
+   "height": 396,
+   "bytes": 5590
+  },
+  {
+   "file": "editable/html/banners/linkedin-profile-banner_light_1584x396.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1584,
+   "height": 396,
+   "bytes": 5578
+  },
+  {
+   "file": "editable/html/banners/newsletter-header_dark_1200x400.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1200,
+   "height": 400,
+   "bytes": 5570
+  },
+  {
+   "file": "editable/html/banners/newsletter-header_light_1200x400.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1200,
+   "height": 400,
+   "bytes": 5558
+  },
+  {
+   "file": "editable/html/banners/x-header_dark_1500x500.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1500,
+   "height": 500,
+   "bytes": 5576
+  },
+  {
+   "file": "editable/html/banners/x-header_light_1500x500.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1500,
+   "height": 500,
+   "bytes": 5564
+  },
+  {
+   "file": "editable/html/banners/youtube-thumbnail_1280x720.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1280,
+   "height": 720,
+   "bytes": 6898
+  },
+  {
+   "file": "editable/html/brand/brand-sheet.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 9340
+  },
+  {
+   "file": "editable/html/carousel/all-slides.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 23681
+  },
+  {
+   "file": "editable/html/carousel/slide-1.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 11087
+  },
+  {
+   "file": "editable/html/carousel/slide-2.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2579
+  },
+  {
+   "file": "editable/html/carousel/slide-3.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 3286
+  },
+  {
+   "file": "editable/html/carousel/slide-4.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2862
+  },
+  {
+   "file": "editable/html/carousel/slide-5.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 3093
+  },
+  {
+   "file": "editable/html/carousel/slide-6.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1801
+  },
+  {
+   "file": "editable/html/demo/connect-mcp_1600x1000.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 2197
+  },
+  {
+   "file": "editable/html/demo/demo_1200x675.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1200,
+   "height": 675,
+   "bytes": 4300
+  },
+  {
+   "file": "editable/html/demo/enrich-person_1600x1000.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 2316
+  },
+  {
+   "file": "editable/html/demo/n8n-workflow_1600x1000.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 3250
+  },
+  {
+   "file": "editable/html/demo/search-people_1600x1000.html",
+   "category": "editable",
+   "format": "html",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 2732
+  },
+  {
+   "file": "editable/html/one-pager/one-pager-a4.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 4212
+  },
+  {
+   "file": "editable/html/one-pager/one-pager-letter.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 4216
+  },
+  {
+   "file": "editable/html/social-images/agencies_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 3027
+  },
+  {
+   "file": "editable/html/social-images/agencies_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 3030
+  },
+  {
+   "file": "editable/html/social-images/agencies_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 3028
+  },
+  {
+   "file": "editable/html/social-images/agencies_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 3047
+  },
+  {
+   "file": "editable/html/social-images/agent-builders_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2405
+  },
+  {
+   "file": "editable/html/social-images/agent-builders_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2409
+  },
+  {
+   "file": "editable/html/social-images/agent-builders_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2406
+  },
+  {
+   "file": "editable/html/social-images/agent-builders_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2412
+  },
+  {
+   "file": "editable/html/social-images/automation-builders_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2240
+  },
+  {
+   "file": "editable/html/social-images/automation-builders_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2243
+  },
+  {
+   "file": "editable/html/social-images/automation-builders_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2240
+  },
+  {
+   "file": "editable/html/social-images/automation-builders_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2247
+  },
+  {
+   "file": "editable/html/social-images/consultants_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1700
+  },
+  {
+   "file": "editable/html/social-images/consultants_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1703
+  },
+  {
+   "file": "editable/html/social-images/consultants_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1700
+  },
+  {
+   "file": "editable/html/social-images/consultants_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1707
+  },
+  {
+   "file": "editable/html/social-images/creators_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1720
+  },
+  {
+   "file": "editable/html/social-images/creators_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1723
+  },
+  {
+   "file": "editable/html/social-images/creators_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1720
+  },
+  {
+   "file": "editable/html/social-images/creators_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1727
+  },
+  {
+   "file": "editable/html/social-images/dark-workflow_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1784
+  },
+  {
+   "file": "editable/html/social-images/dark-workflow_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1788
+  },
+  {
+   "file": "editable/html/social-images/dark-workflow_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1785
+  },
+  {
+   "file": "editable/html/social-images/dark-workflow_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1791
+  },
+  {
+   "file": "editable/html/social-images/developers_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1427
+  },
+  {
+   "file": "editable/html/social-images/developers_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1430
+  },
+  {
+   "file": "editable/html/social-images/developers_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1427
+  },
+  {
+   "file": "editable/html/social-images/developers_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1434
+  },
+  {
+   "file": "editable/html/social-images/founders_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2262
+  },
+  {
+   "file": "editable/html/social-images/founders_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2265
+  },
+  {
+   "file": "editable/html/social-images/founders_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2262
+  },
+  {
+   "file": "editable/html/social-images/founders_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2282
+  },
+  {
+   "file": "editable/html/social-images/free-start_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 84844
+  },
+  {
+   "file": "editable/html/social-images/free-start_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 84636
+  },
+  {
+   "file": "editable/html/social-images/free-start_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 84606
+  },
+  {
+   "file": "editable/html/social-images/free-start_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 84811
+  },
+  {
+   "file": "editable/html/social-images/light-product_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2437
+  },
+  {
+   "file": "editable/html/social-images/light-product_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2453
+  },
+  {
+   "file": "editable/html/social-images/light-product_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2439
+  },
+  {
+   "file": "editable/html/social-images/light-product_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2445
+  },
+  {
+   "file": "editable/html/social-images/recruiters_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1929
+  },
+  {
+   "file": "editable/html/social-images/recruiters_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1931
+  },
+  {
+   "file": "editable/html/social-images/recruiters_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1929
+  },
+  {
+   "file": "editable/html/social-images/recruiters_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 1949
+  },
+  {
+   "file": "editable/html/social-images/sales-trainers_linkedin-1200x627.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2074
+  },
+  {
+   "file": "editable/html/social-images/sales-trainers_portrait-1080x1350.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2077
+  },
+  {
+   "file": "editable/html/social-images/sales-trainers_square-1080x1080.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2074
+  },
+  {
+   "file": "editable/html/social-images/sales-trainers_x-1600x900.html",
+   "category": "editable",
+   "format": "html",
+   "bytes": 2081
+  },
+  {
+   "file": "editable/svg/banners/linkedin-event-banner_1128x191.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1128,
+   "height": 191,
+   "bytes": 15102
+  },
+  {
+   "file": "editable/svg/banners/linkedin-profile-banner_dark_1584x396.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1584,
+   "height": 396,
+   "bytes": 16029
+  },
+  {
+   "file": "editable/svg/banners/linkedin-profile-banner_light_1584x396.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1584,
+   "height": 396,
+   "bytes": 16029
+  },
+  {
+   "file": "editable/svg/banners/newsletter-header_dark_1200x400.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 400,
+   "bytes": 15860
+  },
+  {
+   "file": "editable/svg/banners/newsletter-header_light_1200x400.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 400,
+   "bytes": 15860
+  },
+  {
+   "file": "editable/svg/banners/x-header_dark_1500x500.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1500,
+   "height": 500,
+   "bytes": 16031
+  },
+  {
+   "file": "editable/svg/banners/x-header_light_1500x500.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1500,
+   "height": 500,
+   "bytes": 16031
+  },
+  {
+   "file": "editable/svg/banners/youtube-thumbnail_1280x720.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1280,
+   "height": 720,
+   "bytes": 17394
+  },
+  {
+   "file": "editable/svg/carousel/slide-1.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 21398
+  },
+  {
+   "file": "editable/svg/carousel/slide-2.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 14268
+  },
+  {
+   "file": "editable/svg/carousel/slide-3.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 15816
+  },
+  {
+   "file": "editable/svg/carousel/slide-4.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 14684
+  },
+  {
+   "file": "editable/svg/carousel/slide-5.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 15417
+  },
+  {
+   "file": "editable/svg/carousel/slide-6.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 12217
+  },
+  {
+   "file": "editable/svg/demo/connect-mcp_1600x1000.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 14575
+  },
+  {
+   "file": "editable/svg/demo/enrich-person_1600x1000.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 14676
+  },
+  {
+   "file": "editable/svg/demo/n8n-workflow_1600x1000.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 16291
+  },
+  {
+   "file": "editable/svg/demo/search-people_1600x1000.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 15857
+  },
+  {
+   "file": "editable/svg/social-images/agencies_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 14596
+  },
+  {
+   "file": "editable/svg/social-images/agencies_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 14607
+  },
+  {
+   "file": "editable/svg/social-images/agencies_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 14423
+  },
+  {
+   "file": "editable/svg/social-images/agencies_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 14535
+  },
+  {
+   "file": "editable/svg/social-images/agent-builders_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 14718
+  },
+  {
+   "file": "editable/svg/social-images/agent-builders_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 14574
+  },
+  {
+   "file": "editable/svg/social-images/agent-builders_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 14549
+  },
+  {
+   "file": "editable/svg/social-images/agent-builders_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 14649
+  },
+  {
+   "file": "editable/svg/social-images/automation-builders_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 14958
+  },
+  {
+   "file": "editable/svg/social-images/automation-builders_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 14820
+  },
+  {
+   "file": "editable/svg/social-images/automation-builders_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 14794
+  },
+  {
+   "file": "editable/svg/social-images/automation-builders_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 14924
+  },
+  {
+   "file": "editable/svg/social-images/consultants_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 13738
+  },
+  {
+   "file": "editable/svg/social-images/consultants_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 13745
+  },
+  {
+   "file": "editable/svg/social-images/consultants_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 13581
+  },
+  {
+   "file": "editable/svg/social-images/consultants_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 13674
+  },
+  {
+   "file": "editable/svg/social-images/creators_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 13871
+  },
+  {
+   "file": "editable/svg/social-images/creators_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 13771
+  },
+  {
+   "file": "editable/svg/social-images/creators_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 13751
+  },
+  {
+   "file": "editable/svg/social-images/creators_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 13819
+  },
+  {
+   "file": "editable/svg/social-images/dark-workflow_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 13780
+  },
+  {
+   "file": "editable/svg/social-images/dark-workflow_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 13792
+  },
+  {
+   "file": "editable/svg/social-images/dark-workflow_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 13767
+  },
+  {
+   "file": "editable/svg/social-images/dark-workflow_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 13902
+  },
+  {
+   "file": "editable/svg/social-images/developers_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 15062
+  },
+  {
+   "file": "editable/svg/social-images/developers_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 14923
+  },
+  {
+   "file": "editable/svg/social-images/developers_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 14899
+  },
+  {
+   "file": "editable/svg/social-images/developers_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 15030
+  },
+  {
+   "file": "editable/svg/social-images/founders_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 14797
+  },
+  {
+   "file": "editable/svg/social-images/founders_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 14809
+  },
+  {
+   "file": "editable/svg/social-images/founders_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 14634
+  },
+  {
+   "file": "editable/svg/social-images/founders_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 14792
+  },
+  {
+   "file": "editable/svg/social-images/free-start_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 95174
+  },
+  {
+   "file": "editable/svg/social-images/free-start_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 95236
+  },
+  {
+   "file": "editable/svg/social-images/free-start_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 95234
+  },
+  {
+   "file": "editable/svg/social-images/free-start_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 95331
+  },
+  {
+   "file": "editable/svg/social-images/light-product_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 15333
+  },
+  {
+   "file": "editable/svg/social-images/light-product_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 15170
+  },
+  {
+   "file": "editable/svg/social-images/light-product_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 15142
+  },
+  {
+   "file": "editable/svg/social-images/light-product_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 15250
+  },
+  {
+   "file": "editable/svg/social-images/recruiters_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 14285
+  },
+  {
+   "file": "editable/svg/social-images/recruiters_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 14136
+  },
+  {
+   "file": "editable/svg/social-images/recruiters_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 14133
+  },
+  {
+   "file": "editable/svg/social-images/recruiters_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 14204
+  },
+  {
+   "file": "editable/svg/social-images/sales-trainers_linkedin-1200x627.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1200,
+   "height": 627,
+   "bytes": 13894
+  },
+  {
+   "file": "editable/svg/social-images/sales-trainers_portrait-1080x1350.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 13748
+  },
+  {
+   "file": "editable/svg/social-images/sales-trainers_square-1080x1080.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 13734
+  },
+  {
+   "file": "editable/svg/social-images/sales-trainers_x-1600x900.svg",
+   "category": "editable",
+   "format": "svg",
+   "width": 1600,
+   "height": 900,
+   "bytes": 13827
+  },
+  {
+   "file": "integrator/data-source-leadsets-dark.svg",
+   "category": "integrator",
+   "format": "svg",
+   "width": 170,
+   "height": 32,
+   "bytes": 12972
+  },
+  {
+   "file": "integrator/data-source-leadsets-dark@4x.png",
+   "category": "integrator",
+   "format": "png",
+   "width": 680,
+   "height": 128,
+   "bytes": 19878
+  },
+  {
+   "file": "integrator/data-source-leadsets-light.svg",
+   "category": "integrator",
+   "format": "svg",
+   "width": 170,
+   "height": 32,
+   "bytes": 12972
+  },
+  {
+   "file": "integrator/data-source-leadsets-light@4x.png",
+   "category": "integrator",
+   "format": "png",
+   "width": 680,
+   "height": 128,
+   "bytes": 19870
+  },
+  {
+   "file": "integrator/powered-by-leadsets-dark.svg",
+   "category": "integrator",
+   "format": "svg",
+   "width": 226,
+   "height": 48,
+   "bytes": 11500
+  },
+  {
+   "file": "integrator/powered-by-leadsets-dark@4x.png",
+   "category": "integrator",
+   "format": "png",
+   "width": 904,
+   "height": 192,
+   "bytes": 28311
+  },
+  {
+   "file": "integrator/powered-by-leadsets-light.svg",
+   "category": "integrator",
+   "format": "svg",
+   "width": 226,
+   "height": 48,
+   "bytes": 11500
+  },
+  {
+   "file": "integrator/powered-by-leadsets-light@4x.png",
+   "category": "integrator",
+   "format": "png",
+   "width": 904,
+   "height": 192,
+   "bytes": 28164
+  },
+  {
+   "file": "integrator/snippets.md",
+   "category": "integrator",
+   "format": "md",
+   "bytes": 756
+  },
+  {
+   "file": "logos/leadsets-app-icon-cream.svg",
+   "category": "logos",
+   "format": "svg",
+   "width": 512,
+   "height": 512,
+   "bytes": 751
+  },
+  {
+   "file": "logos/leadsets-app-icon-cream_1024.png",
+   "category": "logos",
+   "format": "png",
+   "width": 1024,
+   "height": 1024,
+   "bytes": 52880
+  },
+  {
+   "file": "logos/leadsets-app-icon-ink.svg",
+   "category": "logos",
+   "format": "svg",
+   "width": 512,
+   "height": 512,
+   "bytes": 751
+  },
+  {
+   "file": "logos/leadsets-app-icon-ink_1024.png",
+   "category": "logos",
+   "format": "png",
+   "width": 1024,
+   "height": 1024,
+   "bytes": 53366
+  },
+  {
+   "file": "logos/leadsets-email-signature-logo_320x64.png",
+   "category": "logos",
+   "format": "png",
+   "width": 320,
+   "height": 64,
+   "bytes": 10549
+  },
+  {
+   "file": "logos/leadsets-logo-for-dark-bg.svg",
+   "category": "logos",
+   "format": "svg",
+   "width": 240,
+   "height": 48,
+   "bytes": 10556
+  },
+  {
+   "file": "logos/leadsets-logo-for-dark-bg@2x.png",
+   "category": "logos",
+   "format": "png",
+   "width": 480,
+   "height": 96,
+   "bytes": 16212
+  },
+  {
+   "file": "logos/leadsets-logo-for-dark-bg@4x.png",
+   "category": "logos",
+   "format": "png",
+   "width": 960,
+   "height": 192,
+   "bytes": 35441
+  },
+  {
+   "file": "logos/leadsets-logo-for-light-bg.svg",
+   "category": "logos",
+   "format": "svg",
+   "width": 240,
+   "height": 48,
+   "bytes": 10556
+  },
+  {
+   "file": "logos/leadsets-logo-for-light-bg@2x.png",
+   "category": "logos",
+   "format": "png",
+   "width": 480,
+   "height": 96,
+   "bytes": 16548
+  },
+  {
+   "file": "logos/leadsets-logo-for-light-bg@4x.png",
+   "category": "logos",
+   "format": "png",
+   "width": 960,
+   "height": 192,
+   "bytes": 36301
+  },
+  {
+   "file": "logos/leadsets-mark-for-dark-bg.svg",
+   "category": "logos",
+   "format": "svg",
+   "width": 56,
+   "height": 56,
+   "bytes": 670
+  },
+  {
+   "file": "logos/leadsets-mark-for-dark-bg@4x.png",
+   "category": "logos",
+   "format": "png",
+   "width": 224,
+   "height": 224,
+   "bytes": 6988
+  },
+  {
+   "file": "logos/leadsets-mark-for-dark-bg@8x.png",
+   "category": "logos",
+   "format": "png",
+   "width": 448,
+   "height": 448,
+   "bytes": 16987
+  },
+  {
+   "file": "logos/leadsets-mark-for-light-bg.svg",
+   "category": "logos",
+   "format": "svg",
+   "width": 56,
+   "height": 56,
+   "bytes": 670
+  },
+  {
+   "file": "logos/leadsets-mark-for-light-bg@4x.png",
+   "category": "logos",
+   "format": "png",
+   "width": 224,
+   "height": 224,
+   "bytes": 6987
+  },
+  {
+   "file": "logos/leadsets-mark-for-light-bg@8x.png",
+   "category": "logos",
+   "format": "png",
+   "width": 448,
+   "height": 448,
+   "bytes": 17099
+  },
+  {
+   "file": "logos/leadsets-mark-small.svg",
+   "category": "logos",
+   "format": "svg",
+   "width": 56,
+   "height": 56,
+   "bytes": 628
+  },
+  {
+   "file": "one-pager/leadsets-one-pager-a4.pdf",
+   "category": "one-pager",
+   "format": "pdf",
+   "bytes": 36736
+  },
+  {
+   "file": "one-pager/leadsets-one-pager-letter.pdf",
+   "category": "one-pager",
+   "format": "pdf",
+   "bytes": 36621
+  },
+  {
+   "file": "social-images/audiences/agencies_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 84923
+  },
+  {
+   "file": "social-images/audiences/agencies_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 134313
+  },
+  {
+   "file": "social-images/audiences/agencies_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 108272
+  },
+  {
+   "file": "social-images/audiences/agencies_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 121245
+  },
+  {
+   "file": "social-images/audiences/agent-builders_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 91651
+  },
+  {
+   "file": "social-images/audiences/agent-builders_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 144912
+  },
+  {
+   "file": "social-images/audiences/agent-builders_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 120423
+  },
+  {
+   "file": "social-images/audiences/agent-builders_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 133161
+  },
+  {
+   "file": "social-images/audiences/automation-builders_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 79274
+  },
+  {
+   "file": "social-images/audiences/automation-builders_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 123324
+  },
+  {
+   "file": "social-images/audiences/automation-builders_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 101033
+  },
+  {
+   "file": "social-images/audiences/automation-builders_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 115485
+  },
+  {
+   "file": "social-images/audiences/consultants_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 84515
+  },
+  {
+   "file": "social-images/audiences/consultants_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 134409
+  },
+  {
+   "file": "social-images/audiences/consultants_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 109003
+  },
+  {
+   "file": "social-images/audiences/consultants_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 123335
+  },
+  {
+   "file": "social-images/audiences/creators_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 87261
+  },
+  {
+   "file": "social-images/audiences/creators_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 137236
+  },
+  {
+   "file": "social-images/audiences/creators_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 112477
+  },
+  {
+   "file": "social-images/audiences/creators_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 127085
+  },
+  {
+   "file": "social-images/audiences/developers_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 91477
+  },
+  {
+   "file": "social-images/audiences/developers_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 146865
+  },
+  {
+   "file": "social-images/audiences/developers_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 115912
+  },
+  {
+   "file": "social-images/audiences/developers_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 132445
+  },
+  {
+   "file": "social-images/audiences/founders_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 87706
+  },
+  {
+   "file": "social-images/audiences/founders_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 144193
+  },
+  {
+   "file": "social-images/audiences/founders_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 116360
+  },
+  {
+   "file": "social-images/audiences/founders_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 131371
+  },
+  {
+   "file": "social-images/audiences/recruiters_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 91904
+  },
+  {
+   "file": "social-images/audiences/recruiters_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 151319
+  },
+  {
+   "file": "social-images/audiences/recruiters_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 123961
+  },
+  {
+   "file": "social-images/audiences/recruiters_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 136900
+  },
+  {
+   "file": "social-images/audiences/sales-trainers_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 81152
+  },
+  {
+   "file": "social-images/audiences/sales-trainers_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 134191
+  },
+  {
+   "file": "social-images/audiences/sales-trainers_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 108824
+  },
+  {
+   "file": "social-images/audiences/sales-trainers_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 120525
+  },
+  {
+   "file": "social-images/core/dark-workflow_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 97304
+  },
+  {
+   "file": "social-images/core/dark-workflow_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 155651
+  },
+  {
+   "file": "social-images/core/dark-workflow_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 128569
+  },
+  {
+   "file": "social-images/core/dark-workflow_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 144834
+  },
+  {
+   "file": "social-images/core/free-start_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 121032
+  },
+  {
+   "file": "social-images/core/free-start_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 204145
+  },
+  {
+   "file": "social-images/core/free-start_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 231490
+  },
+  {
+   "file": "social-images/core/free-start_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 153025
+  },
+  {
+   "file": "social-images/core/light-product_linkedin-1200x627.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1200,
+   "height": 627,
+   "bytes": 91307
+  },
+  {
+   "file": "social-images/core/light-product_portrait-1080x1350.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1350,
+   "bytes": 150570
+  },
+  {
+   "file": "social-images/core/light-product_square-1080x1080.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1080,
+   "height": 1080,
+   "bytes": 120003
+  },
+  {
+   "file": "social-images/core/light-product_x-1600x900.png",
+   "category": "social-images",
+   "format": "png",
+   "width": 1600,
+   "height": 900,
+   "bytes": 136389
+  },
+  {
+   "file": "usage-rules.md",
+   "category": "docs",
+   "format": "md",
+   "bytes": 1563
+  }
+ ]
+}

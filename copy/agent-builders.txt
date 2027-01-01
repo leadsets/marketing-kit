@@ -1,0 +1,10 @@
+AI AGENT BUILDERS
+
+LINKEDIN
+If you're building an AI agent that researches prospects, it needs a way to find companies and people. Leadsets gives agents B2B data through an API and a remote MCP. Your agent can search, enrich contacts and verify emails in the same workflow. Get a free API key: [YOUR_LINK] (affiliate link)
+
+X
+Building an AI agent that researches prospects? Leadsets gives it B2B data through an API and remote MCP. [YOUR_LINK] #ad
+
+IMAGE HEADLINE
+B2B data for the agents you build.

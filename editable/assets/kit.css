@@ -1,0 +1,64 @@
+@font-face{font-family:"Bricolage Grotesque";font-weight:700;src:url(fonts/BricolageGrotesque_700Bold.ttf)}
+@font-face{font-family:"Bricolage Grotesque";font-weight:800;src:url(fonts/BricolageGrotesque_800ExtraBold.ttf)}
+@font-face{font-family:"Inter";font-weight:400;src:url(fonts/Inter_400Regular.ttf)}
+@font-face{font-family:"Inter";font-weight:500;src:url(fonts/Inter_500Medium.ttf)}
+@font-face{font-family:"Inter";font-weight:600;src:url(fonts/Inter_600SemiBold.ttf)}
+@font-face{font-family:"JetBrains Mono";font-weight:400;src:url(fonts/JetBrainsMono_400Regular.ttf)}
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(fonts/JetBrainsMono_500Medium.ttf)}
+:root{--canvas:#FBF7EF;--ink:#17140F;--tang:#FF5B1F;--lilac:#C9B8FF;--sky:#A5D4FF;--mint:#A6E8C6;--butter:#FFD966;--soft:#FFE4D6;--tt:#B23A0A;--white:#FFFFFF;--warm:#F3EDE1;--line:#E6DDCC;--muted:#5E574C;--dline:#3A332A;--dmuted:#ADA493;--dsurf:#1F1B16}
+*{box-sizing:border-box;margin:0}
+body{margin:0;font-family:"Inter",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;font-variant-ligatures:none}
+.art{position:relative;overflow:hidden;background:var(--canvas)}
+.dark{background:var(--ink);color:var(--canvas)}
+.h{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+.mono{font-family:"JetBrains Mono",monospace}
+.logo{display:block;flex:none}
+.cta{display:inline-block;background:var(--tang);color:var(--ink);font-weight:600;border-radius:.75em;padding:.8em 1.3em;line-height:1.2;white-space:nowrap}
+.url{font-family:"JetBrains Mono",monospace;white-space:nowrap;color:var(--muted)}
+.dark .url{color:var(--dmuted)}
+
+/* social layouts */
+.soc{display:flex}
+.soc .txt{display:flex;flex-direction:column;position:relative}
+.soc .blk{position:relative;display:flex;align-items:center;justify-content:center}
+.soc .act{display:flex;align-items:center}
+.wide{flex-direction:row}
+.wide .txt{justify-content:space-between;flex:none}
+.wide .blk{flex:1}
+.tall{flex-direction:column}
+.tall .txt{flex:none}
+.tall .blk{flex:1}
+.panel{display:inline-flex;background:var(--canvas);align-self:flex-start}
+
+/* vignettes: everything in em so one font-size scales the whole piece */
+.v{width:100%;position:relative}
+.card{background:var(--white);border:1px solid var(--line);border-radius:1.1em;overflow:hidden;color:var(--ink)}
+.card.k{background:var(--dsurf);border-color:var(--dline);color:var(--canvas)}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:.8em 1.1em;border-bottom:1px solid var(--line)}
+.k .bar{border-color:var(--dline)}
+.bar b,.fn{font-family:"JetBrains Mono",monospace;font-weight:500;font-size:.85em}
+.tag{font-family:"JetBrains Mono",monospace;font-size:.72em;color:var(--muted);white-space:nowrap}
+.k .tag,.dark .tag.out{color:var(--dmuted)}
+.row{display:flex;align-items:center;gap:.8em;padding:.72em 1.1em;border-bottom:1px solid var(--line)}
+.row.last{border-bottom:0}
+.k .row{border-color:var(--dline)}
+.row.live{background:var(--soft)}
+.k .row.live{background:#3A2116}
+.sq{width:2.1em;height:2.1em;border-radius:.58em;flex:none}
+.sq.s{width:1.25em;height:1.25em;border-radius:.36em}
+.who{flex:1;min-width:0}
+.who div{font-weight:600;font-size:.95em;line-height:1.3;white-space:nowrap}
+.who p{font-size:.78em;color:var(--muted);line-height:1.35;white-space:nowrap}
+.k .who p{color:var(--dmuted)}
+.st{font-family:"JetBrains Mono",monospace;font-size:.75em;font-weight:500;color:#0E6B43;white-space:nowrap;display:flex;align-items:center;gap:.4em}
+.st svg{width:1em;height:1em}
+.ct{font-family:"JetBrains Mono",monospace;font-size:.85em;white-space:nowrap}
+.dot{width:.8em;height:.8em;border-radius:99px;background:var(--tang);flex:none}
+.say{background:var(--canvas);color:var(--ink);border-radius:1.1em 1.1em 1.1em .3em;padding:.85em 1.1em;font-size:1.08em;line-height:1.35;font-weight:500}
+.code{font-family:"JetBrains Mono",monospace;font-size:.78em;line-height:1.65;padding:1em 1.4em;white-space:pre}
+.code i{font-style:normal;color:var(--dmuted)}
+.code u{text-decoration:none;color:#A5D4FF}
+.code s{text-decoration:none;color:#A6E8C6}
+.gap{height:.7em}
+.pill{display:inline-block;border-radius:.45em;padding:.3em .7em;font-size:.8em;font-weight:600;color:var(--ink);white-space:nowrap}
+[data-edit][contenteditable]{outline:2px dashed var(--tang);outline-offset:4px}

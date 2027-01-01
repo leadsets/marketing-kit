@@ -1,0 +1,9 @@
+SHORT EMAIL TO A COLLEAGUE OR CLIENT
+Subject: A B2B data tool for AI agents
+
+Hi [NAME], you mentioned wanting your AI agent to help with company and contact research. Leadsets offers B2B data through an API and a remote MCP. Get a free API key: [YOUR_LINK]. 1,000 free enrichments plus 100 free search records, no card. This is an affiliate link, and I may earn a commission if you sign up.
+
+CLIENT ONBOARDING EMAIL
+Subject: Setting up your Leadsets account
+
+Hi [NAME], for the workflow we discussed, please create your own Leadsets account: [YOUR_LINK]. Your agent or automation will use your account's API key. Let me know once you're set up and we'll connect it together. This is an affiliate link, and I may earn a commission if you sign up.

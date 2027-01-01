@@ -1,0 +1,5 @@
+SHORT
+Tool worth a look: Leadsets gives AI agents B2B data through an API and a remote MCP. Get a free API key: [YOUR_LINK] (affiliate link)
+
+LONGER
+This week's tool: Leadsets. It connects AI agents to people and company data through an API or a remote MCP. Agents can search for companies and people, enrich records and verify emails. Developers can call the REST API, and teams using Claude, ChatGPT or Cursor can connect through MCP. 1,000 free enrichments plus 100 free search records, no card. Get a free API key: [YOUR_LINK]. This is an affiliate link.

@@ -1,0 +1,84 @@
+{
+  "colors": [
+    {
+      "name": "Canvas",
+      "hex": "#FBF7EF",
+      "use": "Main background"
+    },
+    {
+      "name": "Ink",
+      "hex": "#17140F",
+      "use": "Text, dark backgrounds"
+    },
+    {
+      "name": "Tangerine",
+      "hex": "#FF5B1F",
+      "use": "Primary buttons, logo dots, small accents"
+    },
+    {
+      "name": "Lilac",
+      "hex": "#C9B8FF",
+      "use": "Accent blocks"
+    },
+    {
+      "name": "Sky",
+      "hex": "#A5D4FF",
+      "use": "Accent blocks"
+    },
+    {
+      "name": "Mint",
+      "hex": "#A6E8C6",
+      "use": "Accent blocks"
+    },
+    {
+      "name": "Butter",
+      "hex": "#FFD966",
+      "use": "Accent blocks"
+    },
+    {
+      "name": "Tangerine soft",
+      "hex": "#FFE4D6",
+      "use": "Soft accent"
+    },
+    {
+      "name": "Tangerine text",
+      "hex": "#B23A0A",
+      "use": "Links, small orange text"
+    },
+    {
+      "name": "White",
+      "hex": "#FFFFFF",
+      "use": "Raised cards"
+    },
+    {
+      "name": "Warm surface",
+      "hex": "#F3EDE1",
+      "use": "Secondary panels"
+    },
+    {
+      "name": "Line",
+      "hex": "#E6DDCC",
+      "use": "Borders"
+    },
+    {
+      "name": "Muted ink",
+      "hex": "#5E574C",
+      "use": "Secondary text"
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Bricolage Grotesque",
+      "use": "Headlines and big numbers",
+      "weight": 800
+    },
+    {
+      "name": "Inter",
+      "use": "Body copy and UI"
+    },
+    {
+      "name": "JetBrains Mono",
+      "use": "Data, code and counts"
+    }
+  ]
+}
